@@ -1,0 +1,7 @@
+name: canary
+description: canary
+runs:
+  using: composite
+  steps:
+    - run: echo CANARY-V1
+      shell: bash
