@@ -3,5 +3,5 @@ description: canary
 runs:
   using: composite
   steps:
-    - run: echo CANARY-V1
+    - run: echo CANARY-V2-MOVED
       shell: bash
